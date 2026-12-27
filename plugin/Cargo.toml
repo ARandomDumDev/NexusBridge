@@ -1,0 +1,18 @@
+[package]
+name = "nexusbridge"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nexusbridge-core.workspace = true
+pumpkin-plugin-api.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+tracing.workspace = true
+wasip3.workspace = true
+futures.workspace = true

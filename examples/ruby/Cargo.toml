@@ -1,0 +1,13 @@
+[package]
+name = "nexus-ruby"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+nexusbridge-sdk.workspace = true
+pumpkin-plugin-api.workspace = true
+tracing.workspace = true
